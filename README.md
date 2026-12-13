@@ -26,6 +26,6 @@ Web development, software and digital forensics.
 
 ---
 
-[Email](mailto:fabriliceo16@gmail.com) · [GitHub](https://github.com/rekv4ts)
+[GitHub](https://github.com/rekv4ts)
 
 </div>
